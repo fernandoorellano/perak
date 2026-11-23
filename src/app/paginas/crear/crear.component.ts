@@ -19,8 +19,7 @@ export class CrearComponent {
     identificador: new FormControl('', [Validators.required, Validators.pattern('[0-9]*')]),
     descripcion: new FormControl('', [Validators.required, Validators.minLength(6), Validators.pattern('[a-zA-Z0-9 ]*')]),
     cel: new FormControl('', [Validators.required, Validators.pattern('[0-9-]*')]),
-    fecha: new FormControl('', [Validators.required, Validators.minLength(6), Validators.maxLength(6), Validators.pattern('[0-9]*')]),
-    pon: new FormControl('', [Validators.required, Validators.pattern('[0-9]*')])
+    fecha: new FormControl('', [Validators.required, Validators.minLength(6), Validators.maxLength(6), Validators.pattern('[0-9]*')])
   });
 
   mensajeCrear = "";
@@ -41,18 +40,14 @@ export class CrearComponent {
     }else
     if( this.crearForm.controls['fecha']?.errors ){
       this.mensajeCrear = "Error en la fecha."
-    }else
-    if( this.crearForm.controls['pon']?.errors ){
-      this.mensajeCrear = "Error en el nro Pon."
-    }
-    else{
+    }else{
       this.mensajeCrear = ''
     
     const nuevoAbonado: any = {
       identificador: this.crearForm.value.identificador,
       descripcion: this.crearForm.value.descripcion,
       fecha: this.crearForm.value.fecha,
-      pon: this.crearForm.value.pon,
+      pon: "1",
       cel: this.crearForm.value.cel,
       pagoEnero: "",
       pagoFebrero: "",
