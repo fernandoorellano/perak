@@ -1,8 +1,6 @@
 import { Component } from '@angular/core';
-import { Abonado } from '../../interfaces/abonado';
 import { FirestoreService } from '../../servicios/firestore.service';
 import { FormGroup, FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
-import { AuthService } from '../../servicios/auth.service';
 
 @Component({
   selector: 'app-crear',

@@ -12,9 +12,10 @@ import { CommonModule } from '@angular/common';
 })
 export class ListadofirebaseComponent {
 
-  constructor(public fireServ : FirestoreService, public fechaServ: FechaService) { }
+  constructor(public fireServ : FirestoreService, public fechaServ: FechaService) {}
   
   ngOnInit(): void {
-    this.fireServ.obtenerDatos()
-  }  
+    this.fireServ.obtenerDatos();
+  }
+
 }

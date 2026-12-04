@@ -13,7 +13,12 @@
     display: flex;
 }
 
-
+.descargarPdf{
+      display: flex;
+    justify-content: center;
+    align-items:center;
+    margin-bottom: 10px;
+}
 
 .col{
     display: flex;

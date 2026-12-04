@@ -121,7 +121,18 @@ export class ListadofireService {
             if(abonado.pagoNoviembre != 'p' && abonado.pagoNoviembre != 'P'){
               abonado.pagoNoviembre = pago;
             }else
-            {abonado.pagoDiciembre = pago;}
+            {abonado.pagoDiciembre = pago;
+              abonado.pagoEnero = '';
+              abonado.pagoFebrero = '';
+              abonado.pagoMarzo = '';
+              abonado.pagoAbril = '';
+              abonado.pagoMayo = '';
+              abonado.pagoJunio = '';
+              abonado.pagoJulio = '';
+              abonado.pagoAgosto = '';
+              abonado.pagoSeptiembre = '';
+              abonado.pagoOctubre = '';
+            }
         break;
       }
       this.firesServ.actualizarPago(abonado);
